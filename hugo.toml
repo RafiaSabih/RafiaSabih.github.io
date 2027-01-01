@@ -12,3 +12,7 @@ theme = "PaperMod"
   [[params.socialIcons]]
     name = "linkedin"
     url = "https://www.linkedin.com/in/rafia-sabih/"
+
+  [params.homeInfoParams]
+    Title = "Parallel Thoughts"
+    Content = "Notes on PostgreSQL internals by Rafia Sabih"
