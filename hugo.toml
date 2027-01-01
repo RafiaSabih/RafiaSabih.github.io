@@ -1,0 +1,14 @@
+baseURL = "https://rafiasabih.github.io/"
+title = "Parallel Thoughts"
+theme = "PaperMod"
+[params]
+  description = "PostgreSQL internals: planner, executor, parallel query and postgres_fdw"
+  author = "Rafia Sabih"
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/RafiaSabih"
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/rafia-sabih/"
